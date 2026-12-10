@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML5 Semantic Elements - Straw Hat Logbook</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f1ea;
+            color: #222;
+        }
+
+        header {
+            background-color: #1b263b;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 10px;
+            background-color: #415a77;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            color: #ffd166;
+        }
+
+        /* Flex layout to place main content and sidebar side-by-side */
+        main {
+            display: flex;
+            gap: 20px;
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        .content-column {
+            flex: 3;
+        }
+
+        section, article {
+            background-color: #ffffff;
+            padding: 15px 20px;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        figure {
+            text-align: center;
+            background-color: #f9f9f9;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin: 15px 0;
+        }
+
+        figcaption {
+            font-style: italic;
+            font-size: 0.9em;
+            color: #555;
+            margin-top: 8px;
+        }
+
+        .ship-status {
+            background-color: #e0fbfc;
+            border-left: 5px solid #0077b6;
+            padding: 15px;
+            border-radius: 4px;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #fff3cd;
+            border: 1px solid #ffeeba;
+            padding: 15px;
+            border-radius: 6px;
+            height: fit-content;
+        }
+
+        .highlight-red {
+            color: #ffd166;
+            font-weight: bold;
+        }
+
+        .highlight-bold {
+            font-weight: bold;
+            color: #d62828;
+        }
+
+        .highlight-blue {
+            color: #0077b6;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #1b263b;
+            color: #ffffff;
+            text-align: center;
+            padding: 12px;
+            margin-top: 20px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Tag -->
+    <header>
+        <h1>Grand Line Daily News</h1>
+        <p>Your trusted source for <span class="highlight-red">World Government</span> and Pirate bounties.</p>
+        
+        <!-- Navigation Tag -->
+        <nav>
+            <a href="#news">Latest News</a>
+            <a href="#crew">Crew Spotlight</a>
+            <a href="#bounties">Bounty Updates</a>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <div class="content-column">
+            <!-- Section Tag -->
+            <section id="news">
+                <h2>Breaking News from the New World</h2>
+
+                <!-- Article Tag -->
+                <article>
+                    <h3>Straw Hat Luffy Declared One of the Four Emperors</h3>
+                    <p>
+                        Following the historic battle at Onigashima in Wano Country, 
+                        <span class="highlight-bold">Monkey D. Luffy</span> has officially been recognized 
+                        as one of the Yonko with a massive bounty of 3,000,000,000 Berries.
+                    </p>
+
+                    <!-- Figure and Figcaption Tags -->
+                    <figure>
+                        <img src="luffy.jpg" alt="Monkey D. Luffy Wanted Poster" width="200" height="200">
+                        <figcaption>Fig 1. Updated Wanted Poster of Emperor Monkey D. Luffy.</figcaption>
+                    </figure>
+                </article>
+            </section>
+
+            <!-- Div Container -->
+            <div id="crew" class="ship-status">
+                <h3>Thousand Sunny Ship Status</h3>
+                <p>
+                    Current Location: <span class="highlight-blue">Egghead Island</span><br>
+                    Shipwright on Duty: Franky
+                </p>
+            </div>
+        </div>
+
+        <!-- Aside Tag (Sidebar / Related Info) -->
+        <aside id="bounties">
+            <h4>Did You Know? (Fun Fact)</h4>
+            <p>
+                Tony Tony Chopper's bounty started at just 50 Berries because the Marines 
+                mistook him for the Straw Hat Pirates' pet!
+            </p>
+        </aside>
+    </main>
+
+    <!-- Footer Tag -->
+    <footer>
+        <p>&copy; 2026 World Economic News Paper | Edited by Big News Morgans</p>
+    </footer>
+
+</body>
+</html>
