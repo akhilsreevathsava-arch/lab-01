@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Tables Demonstration</title>
+</head>
+<body>
+    <h1>Straw Hat Pirates - Academic & Training Record</h1>
+
+    <table border="1" cellpadding="10" cellspacing="0">
+        <!-- Header row spanning across columns -->
+        <tr>
+            <th colspan="4">Grand Line Academy - Crew Record</th>
+        </tr>
+        <tr>
+            <th>Crew ID</th>
+            <th>Pirate Name</th>
+            <th>Subject</th>
+            <th>Score</th>
+        </tr>
+        <!-- Using rowspan to merge cells vertically -->
+        <tr>
+            <td rowspan="2">001</td>
+            <td rowspan="2">Monkey D. Luffy</td>
+            <td>Haki Mastery</td>
+            <td>98</td>
+        </tr>
+        <tr>
+            <td>Navigation Theory</td>
+            <td>45</td>
+        </tr>
+        <tr>
+            <td rowspan="2">002</td>
+            <td rowspan="2">Nami</td>
+            <td>Cartography & Weather</td>
+            <td>100</td>
+        </tr>
+        <tr>
+            <td>Treasure Accounting</td>
+            <td>99</td>
+        </tr>
+        <!-- Using colspan to merge cells horizontally -->
+        <tr>
+            <td colspan="3" align="right"><b>Crew Average:</b></td>
+            <td><b>85.5</b></td>
+        </tr>
+    </table>
+</body>
+</html>

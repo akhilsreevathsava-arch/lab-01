@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Straw Hat Fleet Registration Form</title>
+</head>
+<body>
+    <h1 align="center">Straw Hat Grand Fleet Registration Form</h1>
+
+    <form id="fleetForm" onsubmit="displayData(event)" onreset="clearData()">
+        <table border="0" cellpadding="8" cellspacing="2" align="center">
+            <!-- Text Field -->
+            <tr>
+                <td><label for="fullname">Pirate Name:</label></td>
+                <td><input type="text" id="fullname" name="fullname" placeholder="e.g., Trafalgar D. Water Law" required></td>
+            </tr>
+
+            <!-- Password Field -->
+            <tr>
+                <td><label for="password">Secret Vivre Code:</label></td>
+                <td><input type="password" id="password" name="password" required></td>
+            </tr>
+
+            <!-- Number Field -->
+            <tr>
+                <td><label for="bounty">Current Bounty (Berries):</label></td>
+                <td><input type="number" id="bounty" name="bounty" placeholder="e.g., 3000000000" required></td>
+            </tr>
+
+            <!-- Date of Birth Field -->
+            <tr>
+                <td><label for="dob">Date of Birth:</label></td>
+                <td><input type="date" id="dob" name="dob" required></td>
+            </tr>
+
+            <!-- Radio Buttons -->
+            <tr>
+                <td>Sea of Origin:</td>
+                <td>
+                    <input type="radio" id="east" name="sea" value="East Blue" required>
+                    <label for="east">East Blue</label>
+                    <input type="radio" id="north" name="sea" value="North Blue">
+                    <label for="north">North Blue</label>
+                    <input type="radio" id="grandline" name="sea" value="Grand Line">
+                    <label for="grandline">Grand Line</label>
+                </td>
+            </tr>
+
+            <!-- Checkboxes -->
+            <tr>
+                <td>Haki & Abilities:</td>
+                <td>
+                    <input type="checkbox" id="observation" name="abilities" value="Observation Haki">
+                    <label for="observation">Observation Haki</label>
+                    <input type="checkbox" id="armament" name="abilities" value="Armament Haki">
+                    <label for="armament">Armament Haki</label>
+                    <input type="checkbox" id="devilfruit" name="abilities" value="Devil Fruit">
+                    <label for="devilfruit">Devil Fruit User</label>
+                </td>
+            </tr>
+
+            <!-- Select & Option List Box -->
+            <tr>
+                <td><label for="role">Crew Division:</label></td>
+                <td>
+                    <select id="role" name="role" required>
+                        <option value="">-- Select Division --</option>
+                        <option value="Combatants (Zoro's Squad)">Combatants (Zoro's Squad)</option>
+                        <option value="Navigation & Meteorology (Nami's Squad)">Navigation & Meteorology (Nami's Squad)</option>
+                        <option value="Medical Corps (Chopper's Squad)">Medical Corps (Chopper's Squad)</option>
+                        <option value="Shipwrights & Gadgets (Franky's Squad)">Shipwrights & Gadgets (Franky's Squad)</option>
+                    </select>
+                </td>
+            </tr>
+
+            <!-- Textarea -->
+            <tr>
+                <td valign="top"><label for="dream">Your Dream / Ambition:</label></td>
+                <td><textarea id="dream" name="dream" rows="4" cols="30" placeholder="e.g., Find the All Blue..."></textarea></td>
+            </tr>
+
+            <!-- Submit and Reset Buttons -->
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Join Fleet">
+                    <input type="reset" value="Clear Form">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <br>
+    <!-- Output Table Container -->
+    <div id="outputContainer"></div>
+
+    <script>
+        function displayData(event) {
+            event.preventDefault(); // Prevents page reload
+
+            const name = document.getElementById("fullname").value;
+            const password = document.getElementById("password").value;
+            const bounty = document.getElementById("bounty").value;
+            const dob = document.getElementById("dob").value;
+
+            const seaRadio = document.querySelector('input[name="sea"]:checked');
+            const sea = seaRadio ? seaRadio.value : "Not specified";
+
+            const abilityBoxes = document.querySelectorAll('input[name="abilities"]:checked');
+            const abilities = Array.from(abilityBoxes).map(cb => cb.value).join(", ") || "None";
+
+            const role = document.getElementById("role").value;
+            const dream = document.getElementById("dream").value || "Not specified";
+
+            document.getElementById("outputContainer").innerHTML = `
+                <table border="1" cellpadding="8" cellspacing="0" align="center">
+                    <caption><h3>Registered Pirate Details</h3></caption>
+                    <tr>
+                        <th>Field</th>
+                        <th>Submitted Details</th>
+                    </tr>
+                    <tr>
+                        <td><b>Pirate Name</b></td>
+                        <td>${name}</td>
+                    </tr>
+                    <tr>
+                        <td><b>Secret Vivre Code</b></td>
+                        <td>${password}</td>
+                    </tr>
+                    <tr>
+                        <td><b>Current Bounty</b></td>
+                        <td>${bounty} Berries</td>
+                    </tr>
+                    <tr>
+                        <td><b>Date of Birth</b></td>
+                        <td>${dob}</td>
+                    </tr>
+                    <tr>
+                        <td><b>Sea of Origin</b></td>
+                        <td>${sea}</td>
+                    </tr>
+                    <tr>
+                        <td><b>Haki & Abilities</b></td>
+                        <td>${abilities}</td>
+                    </tr>
+                    <tr>
+                        <td><b>Crew Division</b></td>
+                        <td>${role}</td>
+                    </tr>
+                    <tr>
+                        <td><b>Dream / Ambition</b></td>
+                        <td>${dream}</td>
+                    </tr>
+                </table>
+            `;
+        }
+
+        function clearData() {
+            document.getElementById("outputContainer").innerHTML = "";
+        }
+    </script>
+</body>
+</html>
