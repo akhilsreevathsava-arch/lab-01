@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Profiles</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ffcc80, #ff7043);
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        h1 {
+            background-color: #c62828;
+            color: white;
+            padding: 25px;
+            margin: 0;
+            text-shadow: 2px 2px 4px black;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+            margin-top: 60px;
+        }
+
+        .profile {
+            background-color: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+
+        .profile:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+        }
+
+        img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #c62828;
+            transition: 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.08);
+        }
+
+        h2 {
+            color: #c62828;
+            margin-bottom: 5px;
+        }
+
+        p {
+            color: #555;
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Click an Image to View the Profile</h1>
+
+    <div class="container">
+
+        <div class="profile">
+            <a href="my_profile.html">
+                <img src="luffy.jpg" alt="Luffy's Photo">
+            </a>
+            <h2>Monkey D. Luffy</h2>
+            <p>Captain of the Straw Hat Pirates</p>
+        </div>
+
+        <div class="profile">
+            <a href="friend_profile.html">
+                <img src="zoro.jpg" alt="Zoro's Photo">
+            </a>
+            <h2>Roronoa Zoro</h2>
+            <p>Swordsman of the Straw Hat Pirates</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
