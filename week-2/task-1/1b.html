@@ -1,131 +1,42 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HTML Hyperlinks Demonstration</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: linear-gradient(135deg, #bbdefb, #1565c0);
-            margin: 0;
-            padding: 0;
-            text-align: center;
-        }
-
-        h1 {
-            background-color: #0d47a1;
-            color: white;
-            padding: 25px;
-            margin: 0;
-            text-shadow: 2px 2px 4px black;
-        }
-
-        .container {
-            width: 70%;
-            margin: 40px auto;
-        }
-
-        .link-box {
-            background-color: white;
-            padding: 20px;
-            margin: 20px 0;
-            border-radius: 12px;
-            box-shadow: 0 5px 12px rgba(0,0,0,0.2);
-        }
-
-        p {
-            color: #333;
-            font-size: 16px;
-            line-height: 1.8;
-        }
-
-        b {
-            color: #0d47a1;
-            font-size: 17px;
-        }
-
-        a {
-            display: inline-block;
-            color: white;
-            background-color: #1976d2;
-            text-decoration: none;
-            padding: 10px 18px;
-            border-radius: 8px;
-            margin-top: 8px;
-            transition: 0.3s;
-        }
-
-        a:hover {
-            background-color: #0d47a1;
-            transform: scale(1.05);
-        }
-
-        #bottom-section {
-            background-color: white;
-            margin-top: 300px;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 5px 12px rgba(0,0,0,0.2);
-        }
-
-        #bottom-section h2 {
-            color: #0d47a1;
-        }
-    </style>
+    <title>HTML Hyperlinks</title>
 </head>
 
 <body>
 
-    <h1>Working of Hyperlinks (&lt;a&gt; tag)</h1>
+    <h1>Working of Hyperlinks in HTML</h1>
 
-    <div class="container">
+    <h2>1. Simple Hyperlink</h2>
 
-        <div class="link-box">
-            <p>
-                <b>1. Open in the same tab (target="_self"):</b><br>
-                <a href="https://wikipedia.org" target="_self">
-                    Visit Wikipedia (Same Tab)
-                </a>
-            </p>
-        </div>
+    <a href="https://www.google.com">
+        Open Google
+    </a>
 
-        <div class="link-box">
-            <p>
-                <b>2. Open in a new tab or window (target="_blank"):</b><br>
-                <a href="https://wikipedia.org" target="_blank" rel="noopener noreferrer">
-                    Visit Wikipedia (New Tab)
-                </a>
-            </p>
-        </div>
+    <h2>2. Hyperlink Using target="_blank"</h2>
 
-        <div class="link-box">
-            <p>
-                <b>3. Link to a local HTML file:</b><br>
-                <a href="lists.html">
-                    Go to Lists Demonstration Page
-                </a>
-            </p>
-        </div>
+    <a href="https://www.youtube.com" target="_blank">
+        Open YouTube in New Tab
+    </a>
 
-        <div class="link-box">
-            <p>
-                <b>4. Link to a section on the same page:</b><br>
-                <a href="#bottom-section">
-                    Jump to Bottom Section
-                </a>
-            </p>
-        </div>
+    <h2>3. Hyperlink Using target="_self"</h2>
 
-        <div id="bottom-section">
-            <h2>Bottom Section</h2>
-            <p>You jumped here using an internal anchor link!</p>
-            <a href="#">Back to Top</a>
-        </div>
+    <a href="https://www.wikipedia.org" target="_self">
+        Open Wikipedia in Same Tab
+    </a>
 
-    </div>
+    <h2>4. Email Hyperlink</h2>
+
+    <a href="mailto:example@gmail.com">
+        Send an Email
+    </a>
+
+    <h2>5. Image as a Hyperlink</h2>
+
+    <a href="https://www.google.com" target="_blank">
+        <img src="chopper.jpg" alt="Chopper" width="200">
+    </a>
 
 </body>
 </html>

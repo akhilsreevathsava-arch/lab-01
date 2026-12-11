@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Registration</title>
+</head>
+
+<body>
+
+    <h1>Developer Community Registration</h1>
+
+    <p>Join our community to learn, code and build projects.</p>
+
+    <form action="#" method="post"
+          enctype="multipart/form-data">
+
+        <fieldset>
+
+            <legend>Account Information</legend>
+
+            <label for="username">Full Name:</label><br>
+
+            <input type="text" id="username"
+                   name="username"
+                   placeholder="Enter your full name"
+                   required aria-required="true">
+
+            <br><br>
+
+            <label for="email">Email:</label><br>
+
+            <input type="email" id="email"
+                   name="email"
+                   placeholder="Enter your email"
+                   required aria-required="true">
+
+            <br><br>
+
+            <label for="password">Create Password:</label><br>
+
+            <input type="password" id="password"
+                   name="password"
+                   minlength="6"
+                   placeholder="Minimum 6 characters"
+                   required aria-required="true">
+
+            <br><br>
+
+            <label for="confirm">Confirm Password:</label><br>
+
+            <input type="password" id="confirm"
+                   name="confirm"
+                   minlength="6"
+                   placeholder="Confirm your password"
+                   required aria-required="true">
+
+            <br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+
+            <input type="date" id="dob" name="dob"
+                   required aria-required="true">
+
+            <br><br>
+
+            <fieldset>
+
+                <legend>Gender</legend>
+
+                <input type="radio" id="male"
+                       name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female"
+                       name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other"
+                       name="gender" value="Other">
+                <label for="other">Other</label>
+
+            </fieldset>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+
+            <legend>Developer Information</legend>
+
+            <fieldset>
+
+                <legend>Technical Skills</legend>
+
+                <input type="checkbox" id="python"
+                       name="skills" value="Python">
+                <label for="python">Python</label>
+
+                <input type="checkbox" id="java"
+                       name="skills" value="Java">
+                <label for="java">Java</label>
+
+                <input type="checkbox" id="linux"
+                       name="skills" value="Linux">
+                <label for="linux">Linux</label>
+
+                <input type="checkbox" id="docker"
+                       name="skills" value="Docker">
+                <label for="docker">Docker</label>
+
+            </fieldset>
+
+            <br>
+
+            <label for="country">Country:</label><br>
+
+            <select id="country" name="country"
+                    required aria-required="true">
+
+                <option value="">Select your country</option>
+                <option value="India">India</option>
+                <option value="Japan">Japan</option>
+                <option value="Germany">Germany</option>
+                <option value="USA">USA</option>
+                <option value="Canada">Canada</option>
+
+            </select>
+
+            <br><br>
+
+            <label for="photo">Upload Profile Picture:</label><br>
+
+            <input type="file" id="photo"
+                   name="photo" accept="image/*">
+
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Create Account">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>
