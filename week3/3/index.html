@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Positioning</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+        h1 {
+            color: rgb(108, 171, 212);
+            font-family: Papyrus;
+        }
+        .static {
+            position: static;
+            background-color: lightblue;
+            padding: 10px;
+        }
+        .relative {
+            position: relative;
+            top: 10px;
+            left: 20px;
+            background-color: lightgreen;
+            padding: 10px;
+        }
+        img {
+            float: left;
+            margin: 10px;
+            width: 150px;
+        }
+        .container {
+            position: relative;
+            height: 200px;
+            background-color: lightblue;
+            padding: 10px;
+        }
+        .sidebar {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            width: 100px;
+            height: 150px;
+            background-color: lightgreen;
+            padding: 10px;
+        }
+        .content {
+            margin-left: 140px;
+            width: auto;
+            overflow: hidden;
+        }
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: teal;
+            color: white;
+            padding: 10px;
+            width: 100%;
+            text-align: center;
+        }
+        .main {
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">AVATAR - PANDORA</div>
+    <div class="main">
+        <h1>Welcome to Pandora</h1>
+        <h2>1. Position Static</h2>
+        <div class="static">Jake Sully - Static Position</div>
+        <h2>2. Position Relative</h2>
+        <div class="relative">Neytiri - Relative Position</div>
+        <h2>3. Float Image</h2>
+        <img src="avatar.jpg" alt="Avatar">
+        <p>
+            Welcome to Pandora. Jake Sully is a human who
+            becomes part of the Na'vi people. Neytiri helps
+            him understand the world of Pandora.
+        </p>
+        <br><br>
+        <h2>4. Two Column Layout</h2>
+        <div class="container">
+
+            <div class="sidebar">
+                Pandora Sidebar
+            </div>
+
+            <div class="content">
+                <h3>Avatar Content</h3>
+                <p>Jake Sully and Neytiri live in Pandora.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

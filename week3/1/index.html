@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors</title>
+    <style>
+        p {
+            color: rgb(6, 177, 177);
+        }
+        #pandora {
+            background-color: lightblue;
+            padding: 15px;
+        }
+        .character {
+            color: blue;
+        }
+        a[href*="http"] {
+            color: green;
+        }
+        a:hover {
+            color: red;
+        }
+        p::first-letter {
+            font-size: 50px;
+        }
+        li:nth-child(even) {
+            background-color: lightblue;
+        }
+        h2::before {
+            content: "(@_@)";
+        }
+    </style>
+</head>
+<body>
+    <h1 style="font-family: Papyrus;">AVATAR</h1>
+    <h2>Welcome to Pandora</h2>
+    <p>Welcome to the world of Pandora.</p>
+    <div id="pandora">
+        Lets dive into  Pandora.
+    </div>
+    <h2>Characters</h2>
+    <ul>
+        <li class="character">Jake Sully</li>
+        <li>Neytiri</li>
+        <li class="character">Tuk</li>
+        <li>Neteyam</li>
+    </ul>
+    <a href="https://www.avatar.com">Visit Avatar</a>
+</body>
+</html>

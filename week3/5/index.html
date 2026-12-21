@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Animation</title>
+    <style>
+        body {
+            background-color: lightcyan;
+            text-align: center;
+        }
+
+        h1 {
+            color: rgb(108, 171, 212);
+            font-family: Papyrus;
+        }
+
+        button {
+            background-color: teal;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: blue;
+        }
+
+        .circle {
+            width: 100px;
+            height: 100px;
+            background-color: lightgreen;
+            border-radius: 50%;
+            margin: 50px auto;
+            animation: rotate 2s linear infinite;
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>AVATAR - PANDORA</h1>
+    <h2>CSS Transition</h2>
+    <button>Explore Pandora</button>
+    <h2>CSS Animation</h2>
+    <div class="circle">- - - -</div>
+</body>
+</html>
